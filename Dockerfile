@@ -1,4 +1,4 @@
-FROM node:22.23.2-bookworm-slim AS frontend
+FROM node:22.23.5-bookworm-slim AS frontend
 WORKDIR /build
 COPY package.json package-lock.json ./
 RUN npm ci
@@ -7,7 +7,7 @@ COPY src ./src
 COPY public ./public
 RUN npm run build
 
-FROM python:3.14.6-slim
+FROM python:3.14.9-slim
 COPY --from=ghcr.io/astral-sh/uv:0.13.7 /uv /bin/uv
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 DB_PATH=/data/portal.db \
     UV_COMPILE_BYTECODE=1 UV_LINK_MODE=copy UV_PYTHON_DOWNLOADS=0 PATH="/app/.venv/bin:$PATH"
