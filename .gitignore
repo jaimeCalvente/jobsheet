@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Node / build output
+node_modules/
+dist/
+
+# Runtime state
+data/
+instance/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite3
+*.log
+
+# Local configuration
+.env
+.env.local
