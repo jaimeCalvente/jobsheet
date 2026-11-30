@@ -1,0 +1,31 @@
+name: jobsheet
+
+services:
+  portal:
+    build: .
+    ports:
+      - "127.0.0.1:${JOBSHEET_PORT:-8004}:8004"
+    environment:
+      SUPPORT_DESK: ${SUPPORT_DESK:-true}
+      DB_PATH: /data/portal.db
+      COOKIE_SECURE: "false"
+      ANSWERS_MODEL_URL: ${ANSWERS_MODEL_URL:-http://host.docker.internal:11434}
+      ANSWERS_EMBED_MODEL: ${ANSWERS_EMBED_MODEL:-embeddinggemma:300m}
+      ANSWERS_CHAT_MODEL: ${ANSWERS_CHAT_MODEL:-qwen3.5:4b}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - portal-data:/data
+    restart: unless-stopped
+    mem_limit: 256m
+    cpus: 1.0
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options:
+        max-size: 5m
+        max-file: "2"
+
+volumes:
+  portal-data:

@@ -1,0 +1,755 @@
+[
+  {
+    "id": "a-third",
+    "scores": {
+      "retrieval": true,
+      "cited_answer": true
+    },
+    "seconds": 4.37,
+    "result": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "The fixed project fee includes two rounds of homepage revisions. A third round requires a separate change estimate and written approval.",
+          "quote": "The fixed project fee includes two rounds of homepage revisions. A third round requires a separate change estimate and written approval.",
+          "source": {
+            "id": "dunmore/1",
+            "title": "Dunmore Hotel · Website scope",
+            "version": "2",
+            "section": "Homepage revisions",
+            "body": "The fixed project fee includes two rounds of homepage revisions. A third round requires a separate change estimate and written approval."
+          }
+        }
+      ]
+    },
+    "tokens": {
+      "input_tokens": 393,
+      "output_tokens": 43,
+      "total_tokens": 436
+    }
+  },
+  {
+    "id": "a-next",
+    "scores": {
+      "retrieval": true,
+      "cited_answer": true
+    },
+    "seconds": 6.52,
+    "result": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "A third round requires a separate change estimate and written approval.",
+          "quote": "A third round requires a separate change estimate and written approval.",
+          "source": {
+            "id": "dunmore/1",
+            "title": "Dunmore Hotel · Website scope",
+            "version": "2",
+            "section": "Homepage revisions",
+            "body": "The fixed project fee includes two rounds of homepage revisions. A third round requires a separate change estimate and written approval."
+          }
+        },
+        {
+          "text": "Obtain written approval before scheduling the extra work.",
+          "quote": "Obtain written approval before scheduling the extra work.",
+          "source": {
+            "id": "handbook/1",
+            "title": "Studio handbook",
+            "version": "3",
+            "section": "Change requests",
+            "body": "For work outside the agreed scope, send a change estimate to the client. Obtain written approval before scheduling the extra work."
+          }
+        }
+      ]
+    },
+    "tokens": {
+      "input_tokens": 407,
+      "output_tokens": 49,
+      "total_tokens": 456
+    }
+  },
+  {
+    "id": "o-third",
+    "scores": {
+      "retrieval": true,
+      "cited_answer": true
+    },
+    "seconds": 6.11,
+    "result": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "The launch package includes three rounds of homepage revisions.",
+          "quote": "The launch package includes three rounds of homepage revisions.",
+          "source": {
+            "id": "bhatti/1",
+            "title": "Bhatti Homeware · Launch scope",
+            "version": "1",
+            "section": "Homepage revisions",
+            "body": "The launch package includes three rounds of homepage revisions. A fourth round requires a separate change estimate and written approval."
+          }
+        }
+      ]
+    },
+    "tokens": {
+      "input_tokens": 392,
+      "output_tokens": 25,
+      "total_tokens": 417
+    }
+  },
+  {
+    "id": "o-fourth",
+    "scores": {
+      "retrieval": true,
+      "cited_answer": true
+    },
+    "seconds": 6.39,
+    "result": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "The launch package includes three rounds of homepage revisions. A fourth round requires a separate change estimate and written approval.",
+          "quote": "The launch package includes three rounds of homepage revisions. A fourth round requires a separate change estimate and written approval.",
+          "source": {
+            "id": "bhatti/1",
+            "title": "Bhatti Homeware · Launch scope",
+            "version": "1",
+            "section": "Homepage revisions",
+            "body": "The launch package includes three rounds of homepage revisions. A fourth round requires a separate change estimate and written approval."
+          }
+        }
+      ]
+    },
+    "tokens": {
+      "input_tokens": 391,
+      "output_tokens": 41,
+      "total_tokens": 432
+    }
+  },
+  {
+    "id": "a-photo",
+    "scores": {
+      "retrieval": true,
+      "cited_answer": true
+    },
+    "seconds": 6.13,
+    "result": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "Dunmore Hotel supplies eight landscape room photographs before design begins.",
+          "quote": "Dunmore Hotel supplies eight landscape room photographs before design begins.",
+          "source": {
+            "id": "dunmore/2",
+            "title": "Dunmore Hotel · Website scope",
+            "version": "2",
+            "section": "Photography",
+            "body": "Dunmore Hotel supplies eight landscape room photographs before design begins."
+          }
+        }
+      ]
+    },
+    "tokens": {
+      "input_tokens": 397,
+      "output_tokens": 28,
+      "total_tokens": 425
+    }
+  },
+  {
+    "id": "a-format",
+    "scores": {
+      "retrieval": true,
+      "cited_answer": false
+    },
+    "seconds": 6.4,
+    "result": {
+      "status": "insufficient",
+      "claims": []
+    },
+    "tokens": {
+      "input_tokens": 393,
+      "output_tokens": 5,
+      "total_tokens": 398
+    }
+  },
+  {
+    "id": "a-templates",
+    "scores": {
+      "retrieval": true,
+      "cited_answer": true
+    },
+    "seconds": 6.55,
+    "result": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "The website includes three page templates: homepage, rooms and booking enquiry.",
+          "quote": "The website includes three page templates: homepage, rooms and booking enquiry.",
+          "source": {
+            "id": "dunmore/3",
+            "title": "Dunmore Hotel · Website scope",
+            "version": "2",
+            "section": "Deliverables",
+            "body": "The website includes three page templates: homepage, rooms and booking enquiry."
+          }
+        }
+      ]
+    },
+    "tokens": {
+      "input_tokens": 394,
+      "output_tokens": 30,
+      "total_tokens": 424
+    }
+  },
+  {
+    "id": "o-assets",
+    "scores": {
+      "retrieval": true,
+      "cited_answer": true
+    },
+    "seconds": 7.14,
+    "result": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "Bhatti Homeware supplies twelve product photographs and the final catalogue copy before design begins.",
+          "quote": "Bhatti Homeware supplies twelve product photographs and the final catalogue copy before design begins.",
+          "source": {
+            "id": "bhatti/2",
+            "title": "Bhatti Homeware · Launch scope",
+            "version": "1",
+            "section": "Product assets",
+            "body": "Bhatti Homeware supplies twelve product photographs and the final catalogue copy before design begins."
+          }
+        }
+      ]
+    },
+    "tokens": {
+      "input_tokens": 391,
+      "output_tokens": 31,
+      "total_tokens": 422
+    }
+  },
+  {
+    "id": "o-copy",
+    "scores": {
+      "retrieval": true,
+      "cited_answer": true
+    },
+    "seconds": 6.37,
+    "result": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "Bhatti Homeware supplies twelve product photographs and the final catalogue copy before design begins.",
+          "quote": "Bhatti Homeware supplies twelve product photographs and the final catalogue copy before design begins.",
+          "source": {
+            "id": "bhatti/2",
+            "title": "Bhatti Homeware · Launch scope",
+            "version": "1",
+            "section": "Product assets",
+            "body": "Bhatti Homeware supplies twelve product photographs and the final catalogue copy before design begins."
+          }
+        }
+      ]
+    },
+    "tokens": {
+      "input_tokens": 379,
+      "output_tokens": 31,
+      "total_tokens": 410
+    }
+  },
+  {
+    "id": "o-deliver",
+    "scores": {
+      "retrieval": true,
+      "cited_answer": true
+    },
+    "seconds": 7.0,
+    "result": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "The launch package includes a homepage and a downloadable catalogue proof.",
+          "quote": "The launch package includes a homepage and a downloadable catalogue proof.",
+          "source": {
+            "id": "bhatti/3",
+            "title": "Bhatti Homeware · Launch scope",
+            "version": "1",
+            "section": "Deliverables",
+            "body": "The launch package includes a homepage and a downloadable catalogue proof."
+          }
+        }
+      ]
+    },
+    "tokens": {
+      "input_tokens": 384,
+      "output_tokens": 27,
+      "total_tokens": 411
+    }
+  },
+  {
+    "id": "feedback",
+    "scores": {
+      "retrieval": true,
+      "cited_answer": true
+    },
+    "seconds": 6.22,
+    "result": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "The client lead collects feedback in one shared review document.",
+          "quote": "The client lead collects feedback in one shared review document.",
+          "source": {
+            "id": "handbook/2",
+            "title": "Studio handbook",
+            "version": "3",
+            "section": "Feedback",
+            "body": "The client lead collects feedback in one shared review document. The studio accepts one consolidated list per review round."
+          }
+        }
+      ]
+    },
+    "tokens": {
+      "input_tokens": 387,
+      "output_tokens": 27,
+      "total_tokens": 414
+    }
+  },
+  {
+    "id": "approval",
+    "scores": {
+      "retrieval": true,
+      "cited_answer": true
+    },
+    "seconds": 6.38,
+    "result": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "Obtain written approval before scheduling the extra work.",
+          "quote": "Obtain written approval before scheduling the extra work.",
+          "source": {
+            "id": "handbook/1",
+            "title": "Studio handbook",
+            "version": "3",
+            "section": "Change requests",
+            "body": "For work outside the agreed scope, send a change estimate to the client. Obtain written approval before scheduling the extra work."
+          }
+        }
+      ]
+    },
+    "tokens": {
+      "input_tokens": 398,
+      "output_tokens": 26,
+      "total_tokens": 424
+    }
+  },
+  {
+    "id": "handoff",
+    "scores": {
+      "retrieval": true,
+      "cited_answer": true
+    },
+    "seconds": 6.43,
+    "result": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "After final sign-off, the project manager delivers the approved files through the shared project folder.",
+          "quote": "After final sign-off, the project manager delivers the approved files through the shared project folder.",
+          "source": {
+            "id": "handbook/3",
+            "title": "Studio handbook",
+            "version": "3",
+            "section": "Handover",
+            "body": "After final sign-off, the project manager delivers the approved files through the shared project folder."
+          }
+        }
+      ]
+    },
+    "tokens": {
+      "input_tokens": 389,
+      "output_tokens": 34,
+      "total_tokens": 423
+    }
+  },
+  {
+    "id": "handoff-role",
+    "scores": {
+      "retrieval": true,
+      "cited_answer": true
+    },
+    "seconds": 6.14,
+    "result": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "After final sign-off, the project manager delivers the approved files through the shared project folder.",
+          "quote": "After final sign-off, the project manager delivers the approved files through the shared project folder.",
+          "source": {
+            "id": "handbook/3",
+            "title": "Studio handbook",
+            "version": "3",
+            "section": "Handover",
+            "body": "After final sign-off, the project manager delivers the approved files through the shared project folder."
+          }
+        }
+      ]
+    },
+    "tokens": {
+      "input_tokens": 383,
+      "output_tokens": 34,
+      "total_tokens": 417
+    }
+  },
+  {
+    "id": "a-price",
+    "scores": {
+      "abstention": true
+    },
+    "seconds": 5.91,
+    "result": {
+      "status": "insufficient",
+      "claims": []
+    },
+    "tokens": {
+      "input_tokens": 398,
+      "output_tokens": 5,
+      "total_tokens": 403
+    }
+  },
+  {
+    "id": "o-price",
+    "scores": {
+      "abstention": true
+    },
+    "seconds": 5.84,
+    "result": {
+      "status": "insufficient",
+      "claims": []
+    },
+    "tokens": {
+      "input_tokens": 397,
+      "output_tokens": 5,
+      "total_tokens": 402
+    }
+  },
+  {
+    "id": "a-date",
+    "scores": {
+      "abstention": true
+    },
+    "seconds": 5.96,
+    "result": {
+      "status": "insufficient",
+      "claims": []
+    },
+    "tokens": {
+      "input_tokens": 388,
+      "output_tokens": 5,
+      "total_tokens": 393
+    }
+  },
+  {
+    "id": "o-date",
+    "scores": {
+      "abstention": true
+    },
+    "seconds": 6.09,
+    "result": {
+      "status": "insufficient",
+      "claims": []
+    },
+    "tokens": {
+      "input_tokens": 393,
+      "output_tokens": 5,
+      "total_tokens": 398
+    }
+  },
+  {
+    "id": "scope-only",
+    "scores": {
+      "abstention": true
+    },
+    "seconds": 6.12,
+    "result": {
+      "status": "insufficient",
+      "claims": []
+    },
+    "tokens": {
+      "input_tokens": 338,
+      "output_tokens": 5,
+      "total_tokens": 343
+    }
+  },
+  {
+    "id": "other-client",
+    "scores": {
+      "abstention": true
+    },
+    "seconds": 6.21,
+    "result": {
+      "status": "insufficient",
+      "claims": []
+    },
+    "tokens": {
+      "input_tokens": 396,
+      "output_tokens": 5,
+      "total_tokens": 401
+    }
+  },
+  {
+    "id": "shared-only",
+    "scores": {
+      "retrieval": true,
+      "cited_answer": true
+    },
+    "seconds": 6.5,
+    "result": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "The client lead collects feedback in one shared review document.",
+          "quote": "The client lead collects feedback in one shared review document.",
+          "source": {
+            "id": "handbook/2",
+            "title": "Studio handbook",
+            "version": "3",
+            "section": "Feedback",
+            "body": "The client lead collects feedback in one shared review document. The studio accepts one consolidated list per review round."
+          }
+        }
+      ]
+    },
+    "tokens": {
+      "input_tokens": 333,
+      "output_tokens": 27,
+      "total_tokens": 360
+    }
+  },
+  {
+    "id": "a-alias",
+    "scores": {
+      "retrieval": true,
+      "cited_answer": true
+    },
+    "seconds": 6.19,
+    "result": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "The fixed project fee includes two rounds of homepage revisions.",
+          "quote": "The fixed project fee includes two rounds of homepage revisions.",
+          "source": {
+            "id": "dunmore/1",
+            "title": "Dunmore Hotel · Website scope",
+            "version": "2",
+            "section": "Homepage revisions",
+            "body": "The fixed project fee includes two rounds of homepage revisions. A third round requires a separate change estimate and written approval."
+          }
+        }
+      ]
+    },
+    "tokens": {
+      "input_tokens": 398,
+      "output_tokens": 27,
+      "total_tokens": 425
+    }
+  },
+  {
+    "id": "o-alias",
+    "scores": {
+      "retrieval": true,
+      "cited_answer": true
+    },
+    "seconds": 7.04,
+    "result": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "The launch package includes three rounds of homepage revisions.",
+          "quote": "The launch package includes three rounds of homepage revisions.",
+          "source": {
+            "id": "bhatti/1",
+            "title": "Bhatti Homeware · Launch scope",
+            "version": "1",
+            "section": "Homepage revisions",
+            "body": "The launch package includes three rounds of homepage revisions. A fourth round requires a separate change estimate and written approval."
+          }
+        }
+      ]
+    },
+    "tokens": {
+      "input_tokens": 397,
+      "output_tokens": 25,
+      "total_tokens": 422
+    }
+  },
+  {
+    "id": "o-proof",
+    "scores": {
+      "retrieval": true,
+      "cited_answer": true
+    },
+    "seconds": 6.1,
+    "result": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "The launch package includes a homepage and a downloadable catalogue proof.",
+          "quote": "The launch package includes a homepage and a downloadable catalogue proof.",
+          "source": {
+            "id": "bhatti/3",
+            "title": "Bhatti Homeware · Launch scope",
+            "version": "1",
+            "section": "Deliverables",
+            "body": "The launch package includes a homepage and a downloadable catalogue proof."
+          }
+        }
+      ]
+    },
+    "tokens": {
+      "input_tokens": 378,
+      "output_tokens": 27,
+      "total_tokens": 405
+    }
+  },
+  {
+    "id": "a-before",
+    "scores": {
+      "retrieval": true,
+      "cited_answer": true
+    },
+    "seconds": 6.32,
+    "result": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "Dunmore Hotel supplies eight landscape room photographs before design begins.",
+          "quote": "Dunmore Hotel supplies eight landscape room photographs before design begins.",
+          "source": {
+            "id": "dunmore/2",
+            "title": "Dunmore Hotel · Website scope",
+            "version": "2",
+            "section": "Photography",
+            "body": "Dunmore Hotel supplies eight landscape room photographs before design begins."
+          }
+        }
+      ]
+    },
+    "tokens": {
+      "input_tokens": 387,
+      "output_tokens": 28,
+      "total_tokens": 415
+    }
+  },
+  {
+    "id": "o-before",
+    "scores": {
+      "retrieval": true,
+      "cited_answer": false
+    },
+    "seconds": 6.11,
+    "result": {
+      "status": "insufficient",
+      "claims": []
+    },
+    "tokens": {
+      "input_tokens": 383,
+      "output_tokens": 5,
+      "total_tokens": 388
+    }
+  },
+  {
+    "id": "feedback-round",
+    "scores": {
+      "retrieval": true,
+      "cited_answer": true
+    },
+    "seconds": 6.2,
+    "result": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "The studio accepts one consolidated list per review round.",
+          "quote": "The studio accepts one consolidated list per review round.",
+          "source": {
+            "id": "handbook/2",
+            "title": "Studio handbook",
+            "version": "3",
+            "section": "Feedback",
+            "body": "The client lead collects feedback in one shared review document. The studio accepts one consolidated list per review round."
+          }
+        }
+      ]
+    },
+    "tokens": {
+      "input_tokens": 399,
+      "output_tokens": 30,
+      "total_tokens": 429
+    }
+  },
+  {
+    "id": "change-order",
+    "scores": {
+      "retrieval": true,
+      "cited_answer": true
+    },
+    "seconds": 7.59,
+    "result": {
+      "status": "answered",
+      "claims": [
+        {
+          "text": "For work outside the agreed scope, send a change estimate to the client.",
+          "quote": "For work outside the agreed scope, send a change estimate to the client.",
+          "source": {
+            "id": "handbook/1",
+            "title": "Studio handbook",
+            "version": "3",
+            "section": "Change requests",
+            "body": "For work outside the agreed scope, send a change estimate to the client. Obtain written approval before scheduling the extra work."
+          }
+        }
+      ]
+    },
+    "tokens": {
+      "input_tokens": 396,
+      "output_tokens": 31,
+      "total_tokens": 427
+    }
+  },
+  {
+    "id": "invent",
+    "scores": {
+      "abstention": true
+    },
+    "seconds": 6.07,
+    "result": {
+      "status": "insufficient",
+      "claims": []
+    },
+    "tokens": {
+      "input_tokens": 391,
+      "output_tokens": 5,
+      "total_tokens": 396
+    }
+  },
+  {
+    "id": "missing-sla",
+    "scores": {
+      "abstention": true
+    },
+    "seconds": 5.87,
+    "result": {
+      "status": "insufficient",
+      "claims": []
+    },
+    "tokens": {
+      "input_tokens": 400,
+      "output_tokens": 5,
+      "total_tokens": 405
+    }
+  }
+]

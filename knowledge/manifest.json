@@ -1,0 +1,23 @@
+[
+  {
+    "id": "dunmore",
+    "scope": "1",
+    "title": "Dunmore Hotel · Website scope",
+    "version": "2",
+    "file": "dunmore.md"
+  },
+  {
+    "id": "bhatti",
+    "scope": "2",
+    "title": "Bhatti Homeware · Launch scope",
+    "version": "1",
+    "file": "bhatti.md"
+  },
+  {
+    "id": "handbook",
+    "scope": null,
+    "title": "Studio handbook",
+    "version": "3",
+    "file": "handbook.md"
+  }
+]

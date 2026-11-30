@@ -1,0 +1,2 @@
+## Enquiry form delivery failures
+When the enquiry form accepts submissions but fails to deliver email, correlate a synthetic submission ID and timestamp with the mail relay and delivery records. For SMTP 535 errors, ask the provider owner to confirm the sender identity, approved authentication method and provider log entry. After verifying the fix, submit a synthetic enquiry and confirm it arrives in the intended inbox.
