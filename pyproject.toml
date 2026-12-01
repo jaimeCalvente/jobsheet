@@ -18,12 +18,12 @@ dependencies = [
 [dependency-groups]
 app = [
     "fastapi==0.165.0",
-    "uvicorn==0.54.0",
+    "uvicorn==0.55.0",
     "langchain-ollama==1.2.0",
 ]
 dev = [
     "pytest==9.2.0",
-    "httpx==0.28.1",
+    "httpx==0.29.0",
     "ruff==0.17.6",
 ]
 
